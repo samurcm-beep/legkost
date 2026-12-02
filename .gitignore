@@ -1,0 +1,8 @@
+node_modules/
+dist/
+Лёгкость.html
+*.p12
+*.jks
+*.keystore
+.claude/
+__pycache__/

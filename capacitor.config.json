@@ -1,0 +1,9 @@
+{
+  "appId": "ua.legkost.app",
+  "appName": "Лёгкость",
+  "webDir": "dist",
+  "backgroundColor": "#f6e9c8",
+  "android": {
+    "allowMixedContent": false
+  }
+}
